@@ -29,7 +29,7 @@ class TopDestinationListFrame extends JFrame {
         listModel = new DefaultListModel<TextAndIcon>();
 
         // Updated destination list for SNHU Travel assignment
-        // Image credits: Destination thumbnails captured via screenshots for academic project use
+        // Destination images used for the travel list interface
         addDestinationNameAndPicture(
             "1. Alaska Cruise - Explore glaciers, wildlife, and breathtaking coastal scenery.",
             new ImageIcon(getClass().getResource("/resources/alaska.jpg")));
